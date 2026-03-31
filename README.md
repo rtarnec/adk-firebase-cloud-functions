@@ -6,7 +6,7 @@ A multi-agent writing pipeline deployed on **Firebase Cloud Functions (2nd gen)*
 
 For a detailed walkthrough of the architecture, design decisions, and step-by-step implementation, read the full Medium article:
 
-👉 **[Agentic AI on Firebase: Building a Multi-Agent Pipeline with Google ADK and Cloud Functions](TODO_MEDIUM_ARTICLE_URL)**
+👉 **[Agentic AI on Firebase: Building a Multi-Agent Pipeline with Google ADK and Cloud Functions](https://medium.com/firebase-tips-tricks/agentic-ai-on-firebase-building-a-multi-agent-pipeline-with-google-adk-and-cloud-functions-9e790bfc9ddf)**
 
 The article covers: ADK core concepts (LlmAgent, BaseAgent, LoopAgent), the asyncio challenge on Cloud Functions, Firestore-based session persistence, dynamic prompt management, the Vue.js frontend integration, and an honest comparison of deployment options (Cloud Functions vs Cloud Run vs Vertex AI Agent Engine).
 

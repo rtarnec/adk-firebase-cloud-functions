@@ -1,6 +1,6 @@
 <template>
   <div class="fog-pipeline">
-    <h1>Fog Index Pipeline1</h1>
+    <h1>Fog Index Pipeline</h1>
     <p class="subtitle">
       Writing with automatic Gunning Fog Index control (target: 12–14).
       The agent writes, then a loop checks and rewrites until the target is reached.
@@ -120,6 +120,7 @@ h1 {
 .subtitle {
   color: #666;
   margin-bottom: 24px;
+  margin-top: 60px;
   font-size: 0.95rem;
 }
 

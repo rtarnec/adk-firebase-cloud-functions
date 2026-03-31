@@ -4,12 +4,12 @@ import { initializeApp } from 'firebase/app'
 // Project settings → General → Your apps → SDK setup and configuration
 
 const firebaseConfig = {
-  apiKey: "AIzaSyBYxWYy4_pJEBpez7WjwiRu8JVdSMIR6tY",
-  authDomain: "adk-firebase-cloud-functions.firebaseapp.com",
-  projectId: "adk-firebase-cloud-functions",
-  storageBucket: "adk-firebase-cloud-functions.firebasestorage.app",
-  messagingSenderId: "271763155382",
-  appId: "1:271763155382:web:1eae55691bedb3f31af917"
+  apiKey: "xxxx",
+  authDomain: "xxxx.firebaseapp.com",
+  projectId: "xxxx",
+  storageBucket: "xxxx.appspot.com",
+  messagingSenderId: "xxxx",
+  appId: "xxxx"
 };
 
 export const app = initializeApp(firebaseConfig)
